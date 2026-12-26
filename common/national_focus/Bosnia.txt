@@ -136,8 +136,6 @@ focus_tree = {
 
         completion_reward = {
                 add_ideas = religion_council
-            
-            
         }
     }
 
@@ -201,7 +199,6 @@ focus_tree = {
 
         completion_reward = {
             add_ideas = free_trade
-            
         }
     }
 
@@ -265,7 +262,6 @@ focus_tree = {
 
         completion_reward = {
             add_ideas = universal_healthcare
-            
         }
     }
 
@@ -586,7 +582,10 @@ focus_tree = {
         available_if_capitulated = no
 
         completion_reward = {
-            add_ideas = defensive_ideas
+            add_timed_idea = {
+                idea = defensive_ideas
+                days = 730
+            }  
             add_ideas = war_economy
             
         }
@@ -620,8 +619,10 @@ focus_tree = {
         available_if_capitulated = no
 
         completion_reward = {
-            add_ideas = war_propaganda
-            
+            add_timed_idea = {
+                idea = war_propaganda
+                days = 365
+            }    
         }
     }
 
@@ -1522,21 +1523,22 @@ focus_tree = {
         available_if_capitulated = no
 
         completion_reward = {
-            every_owned_state = { add_core_of = ROOT }
+            hidden_effect = {
+               every_owned_state = { add_core_of = ROOT }
+               create_country_leader = {
+                    name = "King Safet I of Bosnia"
+                    picture = "king_safet_basagic.dds"
+                    expire = "1965.1.1"
+                    ideology = despotism
+                    traits = {
+                        legitimate_heir
+                    }
+                }
+            }   
             set_cosmetic_tag = BOS_kingdom
             news_event = {
                 id = bosnia_news.4
             }
-            create_country_leader = {
-                name = "King Safet I of Bosnia"
-                picture = "king_safet_basagic.dds"
-                expire = "1965.1.1"
-                ideology = despotism
-                traits = {
-                    legitimate_heir
-                }
-            }
-            country_event = { id = bosnia.34 days = 5 }
         }
     }
 
@@ -1694,9 +1696,11 @@ focus_tree = {
             }
             create_faction = illyrian_union
             CRO = {
+                remove_ideas = illyrian_political_movement
                 add_ideas = illyrian_union_movement
             }
             SLV = {
+                remove_ideas = illyrian_political_movement
                 add_ideas = illyrian_union_movement
             }
             news_event = {
@@ -4644,7 +4648,10 @@ focus_tree = {
 
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus SRB_mobilisation_of_the_masses"
-            add_ideas = mobilisation_of_the_masses
+            add_timed_idea = {
+                idea = mobilisation_of_the_masses
+                days = 365
+            }  
         }
     }
 
@@ -4817,7 +4824,10 @@ focus_tree = {
 
         completion_reward = {
             log = "[GetDateText]: [Root.GetName]: Focus BOS_patriotic_spirit"
-            add_ideas = patriotic_spirit
+            add_timed_idea = {
+                idea = patriotic_spirit
+                days = 365
+            }    
         }
     }
 
@@ -5244,7 +5254,8 @@ focus_tree = {
         }
 
         completion_reward = {
-            add_ideas = worker_rights
+            #add_ideas = worker_rights
+            add_stability = 0.1
             
         }
     }
@@ -5622,8 +5633,10 @@ focus_tree = {
         }
 
         completion_reward = {
-            add_ideas = glory_revolution
-            
+            add_timed_idea = {
+                idea = glory_revolution
+                days = 365
+            }  
         }
     }
 
@@ -5714,8 +5727,9 @@ focus_tree = {
         }
 
         completion_reward = {
-            add_ideas = secret_police
-            
+            #add_ideas = secret_police
+            add_stability = 0.05
+            add_political_power = 50    
         }
     }
 

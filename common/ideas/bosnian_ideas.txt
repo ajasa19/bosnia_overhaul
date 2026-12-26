@@ -265,6 +265,26 @@ ideas = {
 			}
 		}
 
+		my_free_trade_spirit = {
+			picture = free_trade
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.15     
+				industrial_capacity_dockyard = 0.15    
+				production_speed_industrial_complex_factor = 0.15  
+				production_speed_arms_factory_factor = 0.10        
+				production_speed_dockyard_factor = 0.10
+				production_factory_max_efficiency_factor = 0.10
+				production_factory_efficiency_gain_factor = 0.10
+				consumer_goods_factor = -0.05           
+				min_export = 0.20                       
+			}
+		}	
+
 		ustase_influence = {
 		
 			allowed = {
@@ -281,7 +301,7 @@ ideas = {
 
 			modifier = {
 				production_factory_max_efficiency_factor = -0.05
-				stability_factor = 0.5
+				stability_factor = 0.15
 			}
 		}
 
@@ -356,7 +376,26 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = eng_spirit_of_the_industrial_revolution
+			picture = ARG_construction_guilds
+
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+
+		agrarian_reform = {
+		
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_agrarian_reform
 
 			modifier = {
 				production_speed_buildings_factor = 0.1
@@ -495,7 +534,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = universal_healthcare
+			picture = generic_research_bonus
 
 			modifier = {
 				political_power_gain = -0.3 
@@ -723,7 +762,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = worker_rights
+			picture = generic_production_bonus
 			
 			modifier = {
 				industrial_capacity_factory = 0.15
@@ -763,7 +802,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = socialist_science_focus
+			picture = AFG_communist_graduates
 			
 			modifier = {
 				political_power_factor = 0.15   
@@ -860,10 +899,11 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = cult_personality
+			picture = PRC_hundred_regiments_offensive
 			
 			modifier = {
 				political_power_factor = 0.1
+				compliance_gain = 0.05   
 				war_support_weekly = 0.001   
 			}
 		}
@@ -884,6 +924,7 @@ ideas = {
 			
 			modifier = {
 				compliance_gain = 0.1
+				compliance_gain = 0.05   
 				stability_weekly = 0.001   
 			}
 		}
@@ -1029,7 +1070,7 @@ ideas = {
 
 			removal_cost = -1
 
-			picture = ast_abandon_the_westminster_system
+			picture = BOS_ways_of_the_old
 			
 			modifier = {
 				neutrality_drift = 0.10    
@@ -1070,7 +1111,7 @@ ideas = {
 			picture = illyrian_union_movement
 
 			modifier = {
-				neutrality_drift = 0.10
+				neutrality_drift = 0.20
 			}
 		}
 

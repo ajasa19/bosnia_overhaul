@@ -667,21 +667,6 @@ country_event = {
 }
 
 country_event = {
-    id = bosnia.34
-    title = bosnia.34.t
-    desc = bosnia.34.d
-    picture = GFX_BOS_event_right_to_rule
-
-    is_triggered_only = yes
-    fire_only_once = yes
-
-    option = {
-        name = bosnia.34.a
-        add_stability = 0.10
-    }
-}
-
-country_event = {
     id = bosnia.35
     title = bosnia.35.t
     desc = bosnia.35.d

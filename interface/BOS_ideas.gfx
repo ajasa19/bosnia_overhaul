@@ -116,6 +116,11 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_idea_religion_council"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_religion_council.dds"
+	}
+
+	spriteType = {
 		name = "GFX_idea_bosnian_pride"
 		texturefile = "gfx/interface/ideas/bosnian_pride.dds"
 	}
@@ -273,6 +278,10 @@ spriteTypes = {
 			texturefile = "gfx/interface/ideas/BOS_suad_karat.dds"
 		}
 
+	spriteType = {
+		name = "GFX_idea_BOS_ways_of_the_old"
+		texturefile = "gfx/interface/ideas/bosnia_draft_idea_ways_of_the_old.dds"
+	}
 	spriteType = {
 		name = "GFX_idea_BOS_absolute_monarchy"
 		texturefile = "gfx/interface/ideas/bosnia_draft_idea_BOS_absolute_monarchy.dds"
