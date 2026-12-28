@@ -1,0 +1,11 @@
+BOS_corruption_category = {
+    icon = generic_political_actions
+    priority = 100
+ 
+    allowed = { original_tag = BOS }
+ 
+    visible = {
+        has_country_flag = BOS_corruption_campaign
+        NOT = { has_country_flag = dzafer_arrested }
+    }
+}

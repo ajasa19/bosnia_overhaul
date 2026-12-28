@@ -522,27 +522,6 @@ ideas = {
 			}
 		}
 
-		universal_healthcare = {
-		
-			allowed = {
-				always = yes
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = generic_research_bonus
-
-			modifier = {
-				political_power_gain = -0.3 
-				stability_weekly = 0.001
-				consumer_goods_factor = 0.05 
-			}   
-		}
-
 		defensive_ideas = {
 		
 			allowed = {

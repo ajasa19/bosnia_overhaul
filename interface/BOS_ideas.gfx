@@ -27,12 +27,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/illyrian_union_movement.dds"
 	}
 
-	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea universal_healthcare.
-	spriteType = {
-		name = "GFX_idea_universal_healthcare"
-		texturefile = "gfx/interface/ideas/bosnia_draft_idea_universal_healthcare.dds"
-	}
-
 	# TODO: NEEDS EDITING - generated draft; replace with final artwork for idea bosnia_first.
 	spriteType = {
 		name = "GFX_idea_bosnia_first"

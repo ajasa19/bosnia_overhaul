@@ -1,0 +1,89 @@
+BOS_corruption_category = {
+
+    BOS_corruption_inquiry = {
+        icon = generic_political_discourse
+
+        allowed = { original_tag = BOS }
+
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = BOS_corruption_not_busy_tt
+                NOT = { has_country_flag = BOS_corruption_busy }
+            }
+        }
+
+        fire_only_once = yes
+        cost = 50
+        days_remove = 50
+
+        complete_effect = {
+            set_country_flag = BOS_corruption_busy
+        }
+
+        remove_effect = {
+            clr_country_flag = BOS_corruption_busy
+            set_country_flag = BOS_corruption_inquiry_done
+            BOS_advance_corruption = yes
+        }
+
+        ai_will_do = { factor = 10 }
+    }
+
+    BOS_corruption_bribery = {
+        icon = generic_political_discourse
+
+        allowed = { original_tag = BOS }
+
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = BOS_corruption_not_busy_tt
+                NOT = { has_country_flag = BOS_corruption_busy }
+            }
+        }
+
+        fire_only_once = yes
+        cost = 100
+        days_remove = 50
+
+        complete_effect = {
+            set_country_flag = BOS_corruption_busy
+        }
+
+        remove_effect = {
+            clr_country_flag = BOS_corruption_busy
+            set_country_flag = BOS_corruption_bribery_done
+            BOS_advance_corruption = yes
+        }
+
+        ai_will_do = { factor = 10 }
+    }
+
+    BOS_corruption_investigate = {
+        icon = generic_political_discourse
+
+        allowed = { original_tag = BOS }
+
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = BOS_corruption_not_busy_tt
+                NOT = { has_country_flag = BOS_corruption_busy }
+            }
+        }
+
+        fire_only_once = yes
+        cost = 150
+        days_remove = 90
+
+        complete_effect = {
+            set_country_flag = BOS_corruption_busy
+        }
+
+        remove_effect = {
+            clr_country_flag = BOS_corruption_busy
+            set_country_flag = BOS_corruption_investigate_done
+            BOS_advance_corruption = yes
+        }
+
+        ai_will_do = { factor = 10 }
+    }
+}

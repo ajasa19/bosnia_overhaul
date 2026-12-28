@@ -29,8 +29,8 @@
  bosnia.7.d:0 "Ever since it was established, some of our poiticians have resolved to bribery and overall corruption to get rich and influence others for their own benefits, Mehmed Spaho has suggested a crackdown on corruption but that act needs to get approved, but with the corruption taking place, it is highly unlikely."
  bosnia.7.a:0 "We will deal with them later"
 
- bosnia.8.t:0 "Parliament Passes Corruption Policy"
- bosnia.8.d:0 "Spaho's plan of ending corruption in the Bosnian Parliament has been put into effect, the Government hopes that this new policy will expose the politicians who are corrupted and cease corruption overall."
+ bosnia.8.t:0 "Parliament Agrees on Corruption Policies"
+ bosnia.8.d:0 "Spaho's plan of ending corruption in the Bosnian Parliament has gained support, the Government hopes that these proposed policies will expose corrupt politicians and begin the process of targeted arrests."
  bosnia.8.a:0 "Let the Hunt Begin!"
 
  bosnia.9.t:0 "Lower Rates of Corruption"
@@ -155,20 +155,18 @@
  bosnia.35.t:0 "The Lilies Shall Spread"
  bosnia.35.d:0 "With Bosnian authority extended across the new lands, the lilies become a symbol of our expanding ambitions. We now turn our attention to the wider Balkans."
  bosnia.35.a:0 "Let the Lilies Spread"
+ 
  bosnia.36.t:0 "The Succession Debate"
  bosnia.36.d:0 "With the question of succession before us, the future of the Bosnian crown must be decided. We can establish a constitutional monarchy that preserves democratic government, or grant the monarch absolute authority."
  bosnia.36.a:0 "Establish a Constitutional Monarchy"
  bosnia.36.b:0 "Establish an Absolute Monarchy"
- bosnia.37.t:0 "The Alignment Debate"
- bosnia.37.d:0 "The government has begun the debate over Bosnia's place in an increasingly unstable world. One delegation argues that democratic friendship with the Western powers offers security and support. The other argues that Bosnia should preserve its independence and remain neutral, free from the conflicts of foreign blocs."
- bosnia.37.a:0 "Draw closer to the democratic powers"
- bosnia.37.b:0 "Preserve Bosnia's neutrality"
 
  BOS_illyrian_invitation_tt:0 "Albania will be invited to join the Illyrian Union. If they accept, every member guarantees their independence. If they refuse, we decide what happens next."
  bosnia.200.t:0 "Invitation to the Illyrian Union"
  bosnia.200.d:0 "Bosnia has invited us to join the Illyrian Union. Members would guarantee our independence, but we would be bound to their alliance."
  bosnia.200.a:0 "Accept the invitation"
  bosnia.200.b:0 "Decline"
+ 
  bosnia.201.t:0 "Albania Rejects our Invitation"
  bosnia.201.d:0 "Albania has refused to join the Illyrian Union. We can leave them to their own affairs or make them join by force."
  bosnia.201.a:0 "Let them stand alone"
@@ -200,6 +198,14 @@
  bosnia.206.a:0 "Accept their proposal"
  bosnia.206.b:0 "Refuse the union"
 
+ BOS_corruption_category:0 "The Fight Against Corruption"
+ BOS_corruption_inquiry:0 "Launch Corruption Inquiry"
+ BOS_corruption_inquiry_desc:0 "The government has launched a formal inquiry into allegations of corruption within the administration."
+ BOS_corruption_bribery:0 "Crack Down on Bribery"
+ BOS_corruption_bribery_desc:0 "Implement stricter measures to combat bribery and ensure transparency in government dealings."
+ BOS_corruption_investigate:0 "Investigate Parliament Members"
+ BOS_corruption_investigate_desc:0 "Investigate the activities of individual parliament members for any signs of corruption or misconduct."
+
  #News
 
  bosnia_news.1.t:0 "The Fall of Belgrade"
@@ -220,10 +226,6 @@
  bosnia_news.4.t: "A New Kingdom in the Balkans"
  bosnia_news.4.d: "Sarajevo has declared the restoration of the Bosnian Kingdom, with Safet Bašagić proclaiming himself King of Bosnia. With no direct hereditary claim to the throne, Bašagić instead presents himself as the spiritual successor to Ishak Bey Kraloğlu, the last surviving member of the House of Kotromanić. Citing Bosnia's expanding influence and the need for a unifying national institution, he hopes the restored monarchy will legitimise its authority over newly acquired territories. Whether his claim will gain domestic and international recognition remains uncertain. Nevertheless, Bosnia has joined the ranks of Europe's monarchies once more."
  bosnia_news.4.a: "anyone can become a king"
-
- bosnia_news.5.t:0 "Bosnia Joins the Allies"
- bosnia_news.5.d:0 "Bosnia has entered the Allied camp, aligning itself with Britain and its partners. Sarajevo presents the decision as a commitment to collective security and democratic cooperation. The move adds a new Balkan partner to the alliance as tensions continue to rise across Europe."
- bosnia_news.5.a:0 "The balance in the Balkans shifts"
 
  bosnia_news.6.t:0 "Bosnia Signs the Tripartite Pact"
  bosnia_news.6.d:0 "Bosnia has joined the Tripartite Pact, placing itself alongside Germany and its allies. The decision strengthens the Axis position in the Balkans and signals Sarajevo's intention to pursue its ambitions under the protection of a wider power bloc."

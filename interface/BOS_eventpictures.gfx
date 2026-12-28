@@ -157,11 +157,6 @@ spriteTypes = {
 		name = "GFX_BOS_event_albania_request"
 		texturefile = "gfx/event_pictures/bosnia_draft_event_albania_request.dds"
 	}
-	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.37.
-	spriteType = {
-		name = "GFX_BOS_event_alignment_debate"
-		texturefile = "gfx/event_pictures/bosnia_draft_event_alignment_debate.dds"
-	}
 	# TODO: NEEDS EDITING - generated draft; replace with final artwork for event bosnia.41.
 	spriteType = {
 		name = "GFX_BOS_event_bank_nationalisation"

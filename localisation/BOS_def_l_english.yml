@@ -5,7 +5,7 @@
 
 
 ########  CUSTOM EFFECT TOOLTIPS  #########
-bosnia_corruption_crackdown:0 "This focus will initiate Spaho's policy to combat the §RCorruption§!."
+bosnia_corruption_crackdown:0 "This focus will initiate Spaho's policies to combat the §RCorruption§!."
 bosnia_ban_islamski:0 "This focus will lead Bosnia down into becoming an §CEthnostate§!"
 BOS_create_handzar:0 "Bosnia will gain a new division template along with a few divisions"
 bosnia_integrate:0 "§RThis option will start the process of eradicating Serbian Culture in Bosnia§!"
@@ -16,6 +16,8 @@ BOS_King_Tvrtko_I_tt:0 "Creates the §Y'King Tvrtko I' Battleship§! in §YMonte
 bosnia_tito:0 "§CJosip Broz Tito§! becomes leader of the §YSocialist Republic of Bosnia§!"
 bosnia_balkan_union:0 "Forms the §YBalkan Socialist Federal Union§! and gain §CCores§! on §YYugoslav§!, §YAlbanian§!, §YBulgarian§! and §YGreek§! States. "
 bosnia_endorse_islamski:0 "This focus will lead Bosnia down into becoming an §CIslamic State§!"
+BOS_corruption_unlock_tt:0 "Decisions to crack down on corruption will become available"
+BOS_corruption_not_busy_tt:0 "Not committed to another anti-corruption policy"
 
 dzafer_arrested:0 "Arrested"
 

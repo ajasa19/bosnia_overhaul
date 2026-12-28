@@ -109,61 +109,12 @@ country_event = {
     picture = GFX_BOS_event_corruption_policy
 
     is_triggered_only = yes
-
     fire_only_once = yes
 
     option = {
         name = bosnia.8.a
-        hidden_effect = {
-           country_event = { hours = 3600 id = bosnia.9 }
-        }
-        
-    }
-}
-
-country_event = {
-    id = bosnia.9
-    title = bosnia.9.t
-    desc = bosnia.9.d
-    picture = GFX_BOS_event_corruption_progress
-
-    is_triggered_only = yes
-
-    fire_only_once = yes
-
-    option = {
-        name = bosnia.9.a
-        swap_ideas = {
-         remove_idea = corruption
-         add_idea = corruption_2
-        }
-        hidden_effect = {
-           country_event = { hours = 3600 id = bosnia.10 }
-        } 
-        
-    }
-}
-
-country_event = {
-    id = bosnia.10
-    title = bosnia.10.t
-    desc = bosnia.10.d
-    picture = GFX_BOS_event_corruption_arrests
-
-    is_triggered_only = yes
-
-    fire_only_once = yes
-
-    option = {
-        name = bosnia.10.a
-        swap_ideas = {
-         remove_idea = corruption_2
-         add_idea = corruption_3
-        }
-
-        hidden_effect = {
-           country_event = { hours = 4800 id = bosnia.11 }
-        } 
+        custom_effect_tooltip = BOS_corruption_unlock_tt
+        set_country_flag = BOS_corruption_campaign
         
     }
 }
@@ -175,7 +126,6 @@ country_event = {
     picture = GFX_country_event_dzafer_arrested
 
     is_triggered_only = yes
-
     fire_only_once = yes
 
     option = {
@@ -713,39 +663,6 @@ country_event = {
 }
 
 country_event = {
-    id = bosnia.37
-    title = bosnia.37.t
-    desc = bosnia.37.d
-    picture = GFX_BOS_event_alignment_debate
-
-    is_triggered_only = yes
-    fire_only_once = yes
-
-    option = {
-        name = bosnia.37.a
-        add_political_power = 50
-        ENG = {
-            add_opinion_modifier = {
-                target = ROOT
-                modifier = small_increase
-            }
-        }
-        FRA = {
-            add_opinion_modifier = {
-                target = ROOT
-                modifier = small_increase
-            }
-        }
-    }
-
-    option = {
-        name = bosnia.37.b
-        add_political_power = 50
-        add_stability = 0.05
-    }
-}
-
-country_event = {
     id = bosnia.39
     title = bosnia.39.t
     desc = bosnia.39.d
@@ -1060,6 +977,5 @@ country_event = {
         add_political_power = -200
     }
 }
-    
 
     
