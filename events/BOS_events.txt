@@ -956,17 +956,21 @@ country_event = {
 
     option = {
         name = bosnia.206.a
-        set_cosmetic_tag = BOS_CRO
+        custom_effect_tooltip = BOS_cro_union_tt
 
-        if = {
-            limit = { country_exists = CRO }
-            annex_country = {
-                target = CRO
-                transfer_troops = yes
-            }
-            every_state = {
-            limit = { is_core_of = CRO }
-            add_core_of = ROOT
+        hidden_effect = {
+            set_cosmetic_tag = BOS_CRO
+
+            if = {
+                limit = { country_exists = CRO }
+                annex_country = {
+                    target = CRO
+                    transfer_troops = yes
+                }
+                every_state = {
+                    limit = { is_core_of = CRO }
+                    add_core_of = ROOT
+                }
             }
         }
     }

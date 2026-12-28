@@ -1,3 +1,4 @@
+name="Bosnia Overhaul
 version="0.1"
 picture="thumbnail.png"
 tags={
@@ -8,6 +9,5 @@ tags={
 	"Gameplay"
 	"Events"
 }
-name="Bosnia Expanded"
-supported_version="*"
+supported_version="1.20.2.1"
 remote_file_id="2268572284"

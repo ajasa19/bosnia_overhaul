@@ -472,7 +472,7 @@ bookmarks = {
 				chetnik_opposition
 			}
 			focuses = {
-				BOS_form_the_spb
+				BOS_invite_the_marshal
 				BOS_meet_croation_diplomats
 				BOS_restore_the_kingdom
 			}

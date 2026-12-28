@@ -398,7 +398,8 @@ ideas = {
 			picture = generic_agrarian_reform
 
 			modifier = {
-				production_speed_buildings_factor = 0.1
+				monthly_population = 0.15
+    			consumer_goods_factor = -0.03
 			}
 		}
 

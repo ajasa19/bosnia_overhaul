@@ -1,8 +1,7 @@
 ﻿l_english:
 
 ########  CUSTOM BOOKMARK TEXT  #########
- BOS_GATHERING_STORM_DESC:0 "Bosnia stands at the crossroads of Europe, a nation of Muslims, Croats and Serbs, bound by shared land and divided by ambitions. Its young government faces unrest at home with ethnic tensions growing. In the south Croats seek a union with Croatia while in the west Serb radicals seek to see the border on the Drina disappear. Bosnia must choose its path, will it forge unity among its peoples or remove those who oppose the state?"
-
+ BOS_GATHERING_STORM_DESC:0 "Bosnia stands at the crossroads of Europe, a nation of Muslims, Croats and Serbs, bound by shared land and divided by ambitions.\n\nIts young government faces unrest at home with ethnic tensions growing. In the south Croats seek a union with Croatia while in the west Serb radicals seek to see the border on the Drina disappear. Bosnia must choose its path: will it forge unity among its peoples or remove those who oppose the state?"
 
 ########  CUSTOM EFFECT TOOLTIPS  #########
 bosnia_corruption_crackdown:0 "This focus will initiate Spaho's policies to combat the §RCorruption§!."
@@ -16,6 +15,7 @@ BOS_King_Tvrtko_I_tt:0 "Creates the §Y'King Tvrtko I' Battleship§! in §YMonte
 bosnia_tito:0 "§CJosip Broz Tito§! becomes leader of the §YSocialist Republic of Bosnia§!"
 bosnia_balkan_union:0 "Forms the §YBalkan Socialist Federal Union§! and gain §CCores§! on §YYugoslav§!, §YAlbanian§!, §YBulgarian§! and §YGreek§! States. "
 bosnia_endorse_islamski:0 "This focus will lead Bosnia down into becoming an §CIslamic State§!"
+BOS_cro_union_tt:0 "Croatia annexes Bosnia and forms the Union State of Croats and Bosniaks"
 BOS_corruption_unlock_tt:0 "Decisions to crack down on corruption will become available"
 BOS_corruption_not_busy_tt:0 "Not committed to another anti-corruption policy"
 
